@@ -13,11 +13,11 @@ export default function Hero() {
           Instant offers · Marketplace reach · Lifetime guidance
         </p>
         <h1 className="mb-6 text-4xl font-bold text-white md:text-5xl">
-          The iBuyer platform that keeps homeowners in control
+        Smarter buying and selling starts with clarity, not guesswork.
         </h1>
         <p className="mb-8 text-lg text-white/95">
           SmartSell delivers competitive cash offers, syndicates your listing across
-          our marketplace, and guides every decision—from maintenance to refinance—
+          our marketplace, and guides every decision,from maintenance to refinance,
           using live equity, escrow, and market intelligence.
         </p>
         <div className="mb-6 flex flex-col justify-center gap-4 sm:flex-row">

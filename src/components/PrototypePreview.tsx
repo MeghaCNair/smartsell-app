@@ -87,7 +87,7 @@ const sellerEscrowForecast = [
 
 const sellerOffers = [
   { bidder: "SmartSell Direct", type: "Cash", amount: "$1.01M", status: "Evaluating", tone: "info" as Tone, expires: "48 hrs" },
-  { bidder: "Compass Partner Team", type: "Listed", amount: "$1.06M", status: "Prep docs", tone: "success" as Tone, expires: "—" },
+  { bidder: "Compass Partner Team", type: "Listed", amount: "$1.06M", status: "Prep docs", tone: "success" as Tone, expires: "," },
   { bidder: "Maple Street Capital", type: "Leaseback", amount: "$985K", status: "Countered", tone: "warning" as Tone, expires: "23 hrs" },
 ];
 
@@ -239,6 +239,7 @@ export default function PrototypePreview() {
         key="seller-equity"
         title="Equity & mortgage overview"
         description="Track valuation, balance, and available equity with scenarios already modeled."
+        className="xl:col-span-3"
       >
         <div className="grid gap-3 md:grid-cols-3">
           {sellerEquityStats.map((stat) => (
@@ -261,7 +262,7 @@ export default function PrototypePreview() {
     (
       <ModuleCard
         key="seller-simulators"
-        className="lg:col-span-2"
+        className="xl:col-span-3"
         title="Simulators · For homeowners"
         description="Run hold, sell, refinance, or renovation scenarios using sliders to see how the story changes."
       >
@@ -281,7 +282,7 @@ export default function PrototypePreview() {
               </span>
             </div>
             <label className="mt-4 block text-xs font-semibold uppercase tracking-widest text-[var(--color-text)]/70">
-              Hold timeline — {sellerSimInputs.holdYears} yrs
+              Hold timeline , {sellerSimInputs.holdYears} yrs
             </label>
             <input
               type="range"
@@ -328,7 +329,7 @@ export default function PrototypePreview() {
               </span>
             </div>
             <label className="mt-4 block text-xs font-semibold uppercase tracking-widest text-[var(--color-text)]/70">
-              Target refinance rate — {sellerSimInputs.refiRate.toFixed(1)}%
+              Target refinance rate , {sellerSimInputs.refiRate.toFixed(1)}%
             </label>
             <input
               type="range"
@@ -375,7 +376,7 @@ export default function PrototypePreview() {
               </span>
             </div>
             <label className="mt-4 block text-xs font-semibold uppercase tracking-widest text-[var(--color-text)]/70">
-              Renovation budget — {formatCurrency(sellerSimInputs.renoBudget * 1000)} plan
+              Renovation budget , {formatCurrency(sellerSimInputs.renoBudget * 1000)} plan
             </label>
             <input
               type="range"
@@ -412,7 +413,7 @@ export default function PrototypePreview() {
     (
       <ModuleCard
         key="seller-escrow"
-        className="lg:col-span-2"
+        className="xl:col-span-3"
         title="Escrow forecast"
         description="SmartSell projects taxes, insurance, and reserve adjustments so homeowners know how payments evolve."
       >
@@ -451,8 +452,9 @@ export default function PrototypePreview() {
     (
       <ModuleCard
         key="seller-offers"
+        className="lg:col-span-1 lg:col-start-1 xl:col-span-1 xl:col-start-1"
         title="Active offers"
-        description="Every bid—cash, marketplace, or partnership—stays visible with status and next action."
+        description="Every bid,cash, marketplace, or partnership,stays visible with status and next action."
       >
         <div className="space-y-3">
           {sellerOffers.map((offer) => (
@@ -482,7 +484,7 @@ export default function PrototypePreview() {
         title="Concierge & maintenance marketplace"
         description="Sellers launch and track work orders without leaving the workspace."
       >
-        <ul className="space-y-3">
+        <ul className="space-y-2">
           {sellerVendors.map((vendor) => (
             <li
               key={vendor.vendor}
@@ -584,7 +586,7 @@ export default function PrototypePreview() {
     (
       <ModuleCard
         key="buyer-tours"
-        className="lg:col-span-2"
+        className="xl:col-span-3"
         title="Tour schedule & coordination"
         description="Concierge keeps in-person and virtual walkthroughs aligned across agents, inspectors, and co-buyers."
       >
@@ -630,6 +632,7 @@ export default function PrototypePreview() {
     (
       <ModuleCard
         key="buyer-community"
+        className="xl:col-span-3"
         title="Community & support"
         description="Tap into SmartSell’s subscriber network for mentorship, accountability, and fast answers."
       >
@@ -654,7 +657,7 @@ export default function PrototypePreview() {
     (
       <ModuleCard
         key="buyer-simulators"
-        className="lg:col-span-2"
+        className="xl:col-span-3"
         title="Simulators · For buyers & co-buy partners"
         description="Adjust these sliders to see how affordability, offer strength, and co-buy splits evolve."
       >
@@ -674,7 +677,7 @@ export default function PrototypePreview() {
               </span>
             </div>
             <label className="mt-4 block text-xs font-semibold uppercase tracking-widest text-[var(--color-text)]/70">
-              Down payment — {buyerSimInputs.downPayment}% saved
+              Down payment , {buyerSimInputs.downPayment}% saved
             </label>
             <input
               type="range"
@@ -721,7 +724,7 @@ export default function PrototypePreview() {
               </span>
             </div>
             <label className="mt-4 block text-xs font-semibold uppercase tracking-widest text-[var(--color-text)]/70">
-              SmartSell boost — ${buyerSimInputs.offerBoost}K
+              SmartSell boost , ${buyerSimInputs.offerBoost}K
             </label>
             <input
               type="range"
@@ -768,7 +771,7 @@ export default function PrototypePreview() {
               </span>
             </div>
             <label className="mt-4 block text-xs font-semibold uppercase tracking-widest text-[var(--color-text)]/70">
-              Your equity share — {buyerSimInputs.coBuySplit}% / Partner {buyerSimOutputs.partnerShare}%
+              Your equity share , {buyerSimInputs.coBuySplit}% / Partner {buyerSimOutputs.partnerShare}%
             </label>
             <input
               type="range"
@@ -809,7 +812,7 @@ export default function PrototypePreview() {
       id="prototype"
       className="scroll-mt-28 bg-[var(--color-bg)] py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <div className="text-center">
           <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#556b2f]">
             Prototype preview
@@ -845,100 +848,116 @@ export default function PrototypePreview() {
           ))}
         </div>
 
-        <div className="mt-12 grid gap-8 lg:grid-cols-[1.05fr,0.95fr]">
-          <div className="rounded-3xl bg-gradient-to-br from-[#f8faf4] via-[#eef3e2] to-[#e1ead4] p-8 shadow-[0_20px_45px_rgba(47,58,22,0.12)]">
-            <div className="flex items-center justify-between">
-              <div>
-                <span className="inline-flex items-center rounded-full bg-[#556b2f]/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-[#556b2f]">
-                  {persona.badge}
-                </span>
-                <h3 className="mt-4 text-2xl font-semibold text-[var(--color-text)]">
-                  {persona.label}
-                </h3>
-              </div>
-              <div className="rounded-2xl bg-[#556b2f] px-4 py-3 text-left text-white shadow">
-                <p className="text-xs uppercase tracking-widest opacity-80">Live sentiment</p>
-                <p className="text-lg font-semibold">Green • Confident</p>
-                <p className="text-xs opacity-80">SmartSell concierge monitoring engagement</p>
-              </div>
+        <div className="mt-12 space-y-10">
+          <div className="relative overflow-hidden rounded-[44px] border border-[#556b2f]/35 bg-gradient-to-br from-[#1b260d] via-[#111907] to-[#070c03] p-10 text-white shadow-[0_30px_70px_rgba(10,18,4,0.4)]">
+            <div className="pointer-events-none absolute inset-0 opacity-80">
+              <div className="absolute -top-32 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-[#5a7624]/20 blur-3xl" />
+              <div className="absolute bottom-[-25%] right-[-10%] h-80 w-80 rounded-full bg-[#c2d79b]/10 blur-[100px]" />
             </div>
-
-            <p className="mt-6 text-sm text-[var(--color-text)]">
-              {persona.description}
-            </p>
-
-            <div className="mt-7 grid gap-4 md:grid-cols-3">
-              {persona.metrics.map((metric) => (
-                <div
-                  key={metric.label}
-                  className="rounded-2xl border border-white/60 bg-white/80 p-4 shadow-sm"
-                >
-                  <p className="text-xl font-semibold text-[var(--color-text)]">{metric.value}</p>
-                  <p className="text-xs uppercase tracking-widest text-[var(--color-text)]">
-                    {metric.label}
-                  </p>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-7 rounded-2xl border border-white/60 bg-white/90 p-6 shadow-sm">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#556b2f]">
-                Highlights
-              </p>
-              <ul className="mt-3 space-y-2 text-sm text-[var(--color-text)]">
-                {persona.checklist.map((item) => (
-                  <li key={item}>• {item}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="flex flex-col gap-4">
-            <div className="rounded-3xl border border-[var(--color-sage)] bg-white p-6 shadow">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#556b2f]">
-                Activity timeline
-              </p>
-              <div className="mt-4 space-y-4">
-                {persona.timeline.map((event) => (
-                  <div key={event.title} className="rounded-xl bg-[var(--color-bg)] p-4">
-                    <p className="text-sm font-semibold text-[var(--color-text)]">
-                      {event.title}
-                    </p>
-                    <p className="mt-1 text-xs text-[var(--color-text)]">
-                      {event.detail}
+            <div className="relative grid gap-10 lg:grid-cols-[1.15fr,1fr]">
+              <div className="space-y-7">
+                <div className="flex flex-wrap items-start justify-between gap-4">
+                  <div>
+                    <span className="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.35em] text-[#dbe8c6]">
+                      {persona.badge}
+                    </span>
+                    <h3 className="mt-4 text-3xl font-semibold text-white md:text-4xl">
+                      {persona.label}
+                    </h3>
+                    <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/75">
+                      {persona.description}
                     </p>
                   </div>
-                ))}
-              </div>
-            </div>
+                  <div className="rounded-2xl border border-white/20 bg-white/10 px-5 py-4 text-left text-white shadow-lg backdrop-blur">
+                    <p className="text-xs uppercase tracking-[0.4em] text-white/70">Live sentiment</p>
+                    <p className="mt-2 text-lg font-semibold">Green • Confident</p>
+                    <p className="text-xs text-white/70">Concierge team actively monitoring engagement</p>
+                  </div>
+                </div>
 
-            <div className="rounded-3xl border border-dashed border-[#556b2f]/40 bg-[var(--color-bg)]/70 p-6 text-center">
-              <p className="text-sm font-semibold text-[var(--color-text)]">
-                Want a live walkthrough?
-              </p>
-              <p className="mt-2 text-xs text-[var(--color-text)]">
-                Subscribers can co-browse with SmartSell guides, annotate offers, and launch service orders without leaving the workspace.
-              </p>
-              <div className="mt-4 flex justify-center gap-3">
-                <a
-                  href="#contact"
-                  className="inline-flex items-center rounded-full bg-[#556b2f] px-5 py-2 text-sm font-semibold text-white shadow transition hover:bg-[#6b8e23]"
-                >
-                  Book a session
-                </a>
-                <a
-                  href="#education"
-                  className="inline-flex items-center rounded-full border border-[#556b2f]/40 px-5 py-2 text-sm font-semibold text-[var(--color-text)] transition hover:border-[#556b2f]/60"
-                >
-                  Preview content
-                </a>
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {persona.metrics.map((metric) => (
+                    <div
+                      key={metric.label}
+                      className="rounded-2xl border border-white/20 bg-white/10 p-4 shadow-lg backdrop-blur"
+                    >
+                      <p className="text-2xl font-semibold text-white">{metric.value}</p>
+                      <p className="mt-1 text-xs uppercase tracking-[0.3em] text-white/70">
+                        {metric.label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="space-y-4">
+                  <p className="text-xs font-semibold uppercase tracking-[0.4em] text-[#dbe8c6]">
+                    Highlights
+                  </p>
+                  <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+                    {persona.checklist.map((item) => (
+                      <div
+                        key={item}
+                        className="rounded-2xl border border-white/20 bg-white/10 p-4 text-sm leading-relaxed text-white/80 shadow-sm backdrop-blur"
+                      >
+                        <span className="mr-2 text-[#c7dfa0]">•</span>
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-4">
+                <div className="rounded-3xl border border-white/20 bg-white/10 p-6 shadow-xl backdrop-blur">
+                  <p className="text-xs font-semibold uppercase tracking-[0.4em] text-[#dbe8c6]">
+                    Activity timeline
+                  </p>
+                  <div className="mt-4 space-y-3">
+                    {persona.timeline.map((event) => (
+                      <div
+                        key={event.title}
+                        className="rounded-2xl border border-white/10 bg-black/10 p-4 shadow-sm"
+                      >
+                        <p className="text-sm font-semibold text-white">
+                          {event.title}
+                        </p>
+                        <p className="mt-1 text-xs text-white/70">
+                          {event.detail}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="rounded-3xl border border-dashed border-white/20 bg-white/5 p-5 text-center text-white/80 backdrop-blur">
+                  <p className="text-sm font-semibold text-white">
+                    Want a live walkthrough?
+                  </p>
+                  <p className="mt-2 text-xs">
+                    Co-browse with SmartSell guides, annotate offers, and launch service orders together in real time.
+                  </p>
+                  <div className="mt-4 flex justify-center gap-3">
+                    <a
+                      href="#contact"
+                      className="inline-flex items-center rounded-full bg-white px-5 py-2 text-sm font-semibold text-[#1a250c] shadow transition hover:bg-[#f2f7e7]"
+                    >
+                      Book a session
+                    </a>
+                    <a
+                      href="#education"
+                      className="inline-flex items-center rounded-full border border-white/40 px-5 py-2 text-sm font-semibold text-white transition hover:border-white/70"
+                    >
+                      Preview content
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-2">
-          {(activePersona === "seller" ? sellerModuleCards : buyerModuleCards).map((card) => card)}
+          <div className="grid gap-6 lg:grid-cols-2 lg:grid-flow-row-dense xl:grid-cols-3">
+            {(activePersona === "seller" ? sellerModuleCards : buyerModuleCards).map((card) => card)}
+          </div>
         </div>
       </div>
     </section>

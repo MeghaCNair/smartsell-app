@@ -1,7 +1,7 @@
 const tools = [
   {
     title: "Escrow pulse",
-    detail: "Live forecasts for taxes, insurance, HOA dues, and utility estimates—tied to upcoming renewal cycles.",
+    detail: "Live forecasts for taxes, insurance, HOA dues, and utility estimates,tied to upcoming renewal cycles.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-9 w-9 text-[#556b2f]" fill="none" stroke="currentColor" strokeWidth="1.6">
         <path d="M4 12h3l2-4 3 8 2-4h6" strokeLinecap="round" strokeLinejoin="round" />
@@ -50,7 +50,7 @@ export default function ForecastingTools() {
       id="tools"
       className="scroll-mt-28 bg-[var(--color-bg)] py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <div className="grid gap-10 md:grid-cols-[1.1fr,1fr]">
           <div>
             <span className="text-sm font-semibold uppercase tracking-widest text-[#556b2f]">
@@ -61,7 +61,7 @@ export default function ForecastingTools() {
             </h2>
             <p className="mt-4 text-lg text-[var(--color-text)]">
               Layer proprietary comps, tax data, renovation cost benchmarks, and rate feeds to create scenarios your team
-              can trust—and your homeowners can understand.
+              can trust,and your homeowners can understand.
             </p>
             <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
               <div className="rounded-xl border border-[var(--color-sage)] bg-[var(--color-surface)] p-4 text-sm text-[var(--color-text)]">

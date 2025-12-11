@@ -23,7 +23,7 @@ export default function HowItWorks() {
       id="how-it-works"
       className="bg-[var(--color-bg)] py-20 scroll-mt-28"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <h2 className="mb-12 text-center text-3xl font-bold text-[var(--color-text)] md:text-4xl">
           How SmartSell fits into your transaction workflow
         </h2>

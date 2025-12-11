@@ -42,8 +42,8 @@ export default function BuyerExperience() {
       id="buyers"
       className="scroll-mt-28 bg-gradient-to-br from-white via-[var(--color-bg)] to-white py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="grid items-start gap-12 lg:grid-cols-[1.1fr,1fr]">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
+        <div className="mx-auto flex max-w-5xl flex-col gap-10">
           <div>
             <span className="text-sm font-semibold uppercase tracking-widest text-[#556b2f]">
               For marketplace buyers
@@ -65,11 +65,11 @@ export default function BuyerExperience() {
             </div>
           </div>
 
-          <div className="space-y-5">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {buyerHighlights.map((highlight) => (
               <div
                 key={highlight.heading}
-                className="rounded-2xl border border-[var(--color-sage)] bg-[var(--color-surface)] p-6 shadow-sm backdrop-blur"
+                className="flex h-full flex-col rounded-2xl border border-[var(--color-sage)] bg-[var(--color-surface)] p-6 shadow-sm backdrop-blur"
               >
                 <span className="inline-flex rounded-full bg-[#556b2f]/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-[#556b2f]">
                   {highlight.badge}
@@ -80,7 +80,7 @@ export default function BuyerExperience() {
                 <h3 className="mt-3 text-lg font-semibold text-[var(--color-text)]">
                   {highlight.heading}
                 </h3>
-                <p className="mt-2 text-sm text-[var(--color-text)]">
+                <p className="mt-2 flex-1 text-sm text-[var(--color-text)]">
                   {highlight.copy}
                 </p>
               </div>

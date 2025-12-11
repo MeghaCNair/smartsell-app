@@ -1,7 +1,7 @@
 const services = [
   {
     title: "Maintenance & repair crews",
-    description: "Dispatch vetted pros for tune-ups, punch lists, and emergency fixes—syncing schedules with sellers and your ops team.",
+    description: "Dispatch vetted pros for tune-ups, punch lists, and emergency fixes,syncing schedules with sellers and your ops team.",
     icon: (
       <svg viewBox="0 0 24 24" className="h-9 w-9 text-[#556b2f]" fill="none" stroke="currentColor" strokeWidth="1.6">
         <path d="M6 18v-6l6-3 6 3v6" />
@@ -39,7 +39,7 @@ export default function ServiceNetwork() {
       id="services"
       className="scroll-mt-28 bg-[var(--color-surface)] py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <div className="text-center">
           <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#556b2f]">
             Service marketplace
@@ -48,7 +48,7 @@ export default function ServiceNetwork() {
             A trusted network that keeps every property transaction-ready
           </h2>
           <p className="mt-4 text-base text-[var(--color-text)] md:text-lg">
-            Book from a curated roster of contractors, concierge teams, and post-close specialists—negotiated using
+            Book from a curated roster of contractors, concierge teams, and post-close specialists,negotiated using
             SmartSell volume, managed through your portal.
           </p>
         </div>

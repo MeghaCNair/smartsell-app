@@ -48,13 +48,13 @@ export default function Marketplace() {
       id="marketplace"
       className="scroll-mt-28 bg-[var(--color-surface)] py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <div className="max-w-3xl">
           <span className="text-sm font-semibold uppercase tracking-widest text-[#556b2f]">
             Marketplace & distribution
           </span>
           <h2 className="mt-3 text-3xl font-bold text-[var(--color-text)] md:text-4xl">
-            Tap into instant offers and expansive buyer demand—without switching platforms
+            Tap into instant offers and expansive buyer demand,without switching platforms
           </h2>
           <p className="mt-4 text-lg text-[var(--color-text)]">
             SmartSell routes every property through a single underwriting pipeline, then activates the channels that make

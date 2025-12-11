@@ -13,6 +13,7 @@ const features = [
   {
     title: "Marketplace syndication",
     text: "Publish to our buyer network, partner agents, and institutional investors with one click while tracking engagement.",
+    comingSoon: true,
     icon: (
       <svg viewBox="0 0 24 24" className="h-10 w-10 text-[#556b2f]" fill="none" stroke="currentColor" strokeWidth="1.6">
         <circle cx="12" cy="12" r="3.5" />
@@ -72,13 +73,13 @@ export default function Features() {
       id="features"
       className="bg-[var(--color-bg)] py-20 scroll-mt-28"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <div className="mb-10 text-center">
           <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[#556b2f]">
             SmartSell Platform Stack
           </span>
           <h2 className="mt-3 text-3xl font-bold text-[var(--color-text)] md:text-4xl">
-            More than an offer engine—it's a full growth ecosystem
+            More than an offer engine,it's a full growth ecosystem
           </h2>
           <p className="mt-4 text-base text-[var(--color-text)] md:text-lg">
             Each pillar works together so your team can convert, educate, and service homeowners without stitching together
@@ -94,9 +95,16 @@ export default function Features() {
               <div className="mb-4 inline-flex items-center justify-center rounded-xl bg-[#556b2f]/10 p-3">
                 {feature.icon}
               </div>
-              <h3 className="text-lg font-semibold text-[var(--color-text)]">
-                {feature.title}
-              </h3>
+              <div className="flex items-center gap-2">
+                <h3 className="text-lg font-semibold text-[var(--color-text)]">
+                  {feature.title}
+                </h3>
+                {feature.comingSoon && (
+                  <span className="rounded-full bg-[#556b2f]/10 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-[#556b2f]">
+                    Coming soon
+                  </span>
+                )}
+              </div>
               <p className="mt-2 text-sm text-[var(--color-text)]">
                 {feature.text}
               </p>

@@ -34,7 +34,7 @@ export const homeownerSimulators = [
 export const buyerSimulators = [
   {
     title: "Affordability Pathfinder",
-    summary: "Blend income, debts, rate locks, and SmartSell incentives to map the homes you can win today—and after strategic savings.",
+    summary: "Blend income, debts, rate locks, and SmartSell incentives to map the homes you can win today,and after strategic savings.",
     metrics: [
       { label: "Buying power now", value: "$640K" },
       { label: "Stretch target", value: "$705K" },

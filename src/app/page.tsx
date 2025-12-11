@@ -14,13 +14,12 @@ export default function Page() {
     <>
       <Hero />
       <WhySmartSell />
-      <Features />
-      <Marketplace />
       <BuyerExperience />
+      <Features />
       <Education />
-      <ServiceNetwork />
+      {/* <ServiceNetwork />
       <ForecastingTools />
-      <HowItWorks />
+      <HowItWorks /> */}
       <Footer />
     </>
   );

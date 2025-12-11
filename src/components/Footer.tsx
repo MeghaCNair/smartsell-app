@@ -14,7 +14,7 @@ export default function Footer() {
           <a href="#" className="text-[var(--color-primary)] hover:underline mx-2">Terms</a>
         </nav>
         <p className="text-xs text-[var(--color-text)] opacity-60">
-          Concept prototype — not a licensed financial advisor.
+          Concept prototype , not a licensed financial advisor.
         </p>
       </div>
     </footer>

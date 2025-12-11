@@ -42,8 +42,8 @@ export default function Education() {
       id="education"
       className="scroll-mt-28 bg-[var(--color-bg)] py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="grid items-start gap-12 md:grid-cols-[1.1fr,1fr]">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
+        <div className="mx-auto flex max-w-5xl flex-col gap-10">
           <div>
             <span className="text-sm font-semibold uppercase tracking-widest text-[#556b2f]">
               Education & content
@@ -63,11 +63,11 @@ export default function Education() {
             </ul>
           </div>
 
-          <div className="space-y-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {modules.map((module) => (
               <div
                 key={module.title}
-                className="rounded-2xl border border-[var(--color-sage)] bg-[var(--color-surface)] p-6 shadow-sm"
+                className="flex h-full flex-col rounded-2xl border border-[var(--color-sage)] bg-[var(--color-surface)] p-6 shadow-sm"
               >
                 <div className="mb-4 inline-flex items-center justify-center rounded-xl bg-[#556b2f]/10 p-3">
                   {module.icon}
@@ -75,7 +75,7 @@ export default function Education() {
                 <h3 className="text-lg font-semibold text-[var(--color-text)]">
                   {module.title}
                 </h3>
-                <p className="mt-2 text-sm text-[var(--color-text)]">
+                <p className="mt-2 flex-1 text-sm text-[var(--color-text)]">
                   {module.description}
                 </p>
                 <span className="mt-4 inline-flex items-center rounded-full bg-[#556b2f]/10 px-3 py-1 text-xs font-semibold text-[#556b2f]">

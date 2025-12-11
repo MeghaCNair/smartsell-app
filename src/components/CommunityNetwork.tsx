@@ -9,7 +9,7 @@ const communityPillars = [
   },
   {
     title: "Signal boosts",
-    description: "Broadcast needs—bridge financing, contractor recs, off-market deals—and get introductions sourced by SmartSell concierges.",
+    description: "Broadcast needs,bridge financing, contractor recs, off-market deals,and get introductions sourced by SmartSell concierges.",
   },
 ];
 
@@ -25,7 +25,7 @@ export default function CommunityNetwork() {
       id="community"
       className="scroll-mt-28 bg-[var(--color-surface)] py-20"
     >
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-[90rem] px-6 lg:px-10 xl:px-16">
         <div className="text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-[#556b2f]">
             SmartSell network

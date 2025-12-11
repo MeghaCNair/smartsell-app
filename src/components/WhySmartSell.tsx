@@ -19,13 +19,13 @@ export default function WhySmartSell() {
       id="solutions"
       className="bg-[var(--color-bg)] py-20 scroll-mt-28"
     >
-      <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2">
+      <div className="mx-auto grid max-w-[90rem] grid-cols-1 items-center gap-12 px-6 lg:px-10 xl:px-16 md:grid-cols-2">
         <div>
           <span className="text-sm font-semibold uppercase tracking-widest text-[#556b2f]">
             Comprehensive iBuyer platform
           </span>
           <h2 className="mt-3 text-3xl font-bold text-[var(--color-text)] md:text-4xl">
-            Everything you need to win—and keep—today’s sellers
+            Everything you need to win,and keep,today’s sellers
           </h2>
           <p className="mt-4 text-lg text-[var(--color-text)]">
             SmartSell extends the traditional iBuyer motion with a marketplace engine, education studio, and service
